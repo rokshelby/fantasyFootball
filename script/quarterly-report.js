@@ -1,7 +1,7 @@
 // Loads archive/<year>/q<quarter>report<year>.json and groups managers by tier.
 // Link to a specific report with quarterly-report.html?year=2026&q=1
 const DEFAULT_YEAR = 2026;
-const DEFAULT_QUARTER = 1;
+const DEFAULT_QUARTER = 2;
 
 document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
@@ -54,7 +54,7 @@ async function loadQuarterlyReport(year, quarter) {
         pickDiv.innerHTML = `
         <img src= ${manager.image}>
         <p><strong> ${manager.name}</strong> <br> Record: <strong>${manager.record}</strong> <br>
-        Grade: <span class="draft-grade">${manager.draftgrade}</span> <br>
+        Draft Grade: <span class="draft-grade">${manager.draftgrade}</span> <br>
         ${manager.description}</p>`;
         managerDiv.appendChild(pickDiv);
 

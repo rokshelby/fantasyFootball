@@ -1,0 +1,107 @@
+{
+  "quarter": 2,
+  "weeks": "1–8",
+  "tiers": [
+    "Playoff Bound",
+    "In the Mix",
+    "Bottom Feeders"
+  ],
+  "managers": [
+    {
+      "name": "Same Season Diff Team",
+      "record": "4-4",
+      "tier": "Playoff Bound",
+      "draftgrade": "B+",
+      "description": "Squad still looks good - doesn't reflect the record. Your nfl team cheeks lol. Lost to minshew mania.",
+      "image": "https://media1.tenor.com/m/n_4Kr-3YubYAAAAd/dak-prescott.gif"
+    },
+    {
+      "name": "Sutton On My Face",
+      "record": "4-4",
+      "tier": "In the Mix",
+      "draftgrade": "C+",
+      "description": "Kirko Chainz is still starting...i'm shocked.",
+      "image": "https://media1.tenor.com/m/wiK-3KvZnqAAAAAC/lilkirko-kirk.gif"
+    },
+    {
+      "name": "4XCallowayIAM",
+      "record": "2-6",
+      "tier": "Bottom Feeders",
+      "draftgrade": "C-",
+      "description": "I was right - you in trouble this year.",
+      "image": "https://media.tenor.com/QKdhlcUQqAUAAAAM/dexter-dexter-lawrence.gif"
+    },
+    {
+      "name": "Im Sorry Miss Jackson",
+      "record": "3-5",
+      "tier": "In the Mix",
+      "draftgrade": "D",
+      "description": "Here comes our match week 9. Oh Drake got his juice back. But AJ looking like this aint his year.",
+      "image": "https://media1.tenor.com/m/QFLeZbYDA1kAAAAC/drake-maye-drake-maybe.gif"
+    },
+    {
+      "name": "We Get Big Ol TDs",
+      "record": "4-4",
+      "tier": "In the Mix",
+      "draftgrade": "F",
+      "description": "Your team is in trouble. Cam looking better though.",
+      "image": "https://media1.tenor.com/m/2rDOrhR0SAwAAAAC/tennessee-titans-cam-ward.gif"
+    },
+    {
+      "name": "Montgomery Mollywops",
+      "record": "5-3",
+      "tier": "Playoff Bound",
+      "draftgrade": "C-",
+      "description": "I see you still relevant. Bah. But your real life team...cheeks at the moment.",
+      "image": "https://media1.tenor.com/m/ZdDJ_XOZsVUAAAAC/lamar-jackson-nod-lamar-jackson.gif"
+    },
+    {
+      "name": "Grin and Bear the Swift Justice",
+      "record": "5-3",
+      "tier": "In the Mix",
+      "draftgrade": "C+",
+      "description": "I defintely dont like that your ff and real life teams are in the mix. Just honesty. ",
+      "image": "https://media1.tenor.com/m/8b6rq_uHgNQAAAAd/malik-nabers.gif"
+    },
+    {
+      "name": "AIr Superiority",
+      "record": "5-3",
+      "tier": "In the Mix",
+      "draftgrade": "F",
+      "description": "My team just smacked yours. So all is good. 🐻⬇️ though. ",
+      "image": "https://media1.tenor.com/m/bDeid5bnzmIAAAAC/good-better-best-ben-johnson.gif"
+    },
+    {
+      "name": "Caleb and The Revolution",
+      "record": "2-6",
+      "tier": "Bottom Feeders",
+      "draftgrade": "A",
+      "description": "Just enjoy the bears season. 🐻⬇️",
+      "image": "https://media1.tenor.com/m/XP9flH0BX5EAAAAd/dance-football.gif"
+    },
+    {
+      "name": "Stafford Infection",
+      "record": "2-6",
+      "tier": "Bottom Feeders",
+      "draftgrade": "C+",
+      "description": "I need you to hit the waiver wire and be competitive. ",
+      "image": "https://media1.tenor.com/m/3arPnMfTrNMAAAAC/lions-detroit-lions.gif"
+    },
+    {
+      "name": "Stew's Super Quokkas",
+      "record": "6-2",
+      "tier": "Playoff Bound",
+      "draftgrade": "B",
+      "description": "Bah. Top of the league at the moment.",
+      "image": "https://media.tenor.com/7c5WbE5-SekAAAA1/ceedee-lamb-ceedee.webp"
+    },
+    {
+      "name": "Commishin aint Easy",
+      "record": "5-3",
+      "tier": "Playoff Bound",
+      "draftgrade": "C",
+      "description": "Had some bad losses, but finna turn it around.",
+      "image": "https://media.tenor.com/vmvmvfiKKY8AAAAM/afro-bears.gif"
+    }
+  ]
+}
