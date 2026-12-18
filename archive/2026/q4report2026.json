@@ -1,0 +1,107 @@
+{
+  "quarter": 4,
+  "weeks": "1–14",
+  "tiers": [
+    "Playoffs",
+    "In the Mix",
+    "Toilet Bowl"
+  ],
+  "managers": [
+    {
+      "name": "Stew's Super Quokkas",
+      "record": "11-3",
+      "tier": "Playoffs",
+      "draftgrade": "B",
+      "description": "We haven't forgotten about you wanting jordyn tyson on your team, just to drop him later.",
+      "image": "https://media.tenor.com/7c5WbE5-SekAAAA1/ceedee-lamb-ceedee.webp"
+    },
+    {
+      "name": "Montgomery Mollywops",
+      "record": "8-6",
+      "tier": "Playoffs",
+      "draftgrade": "C-",
+      "description": "Cool story bro. You made the playoffs. Your real life team is still a mess.",
+      "image": "https://media1.tenor.com/m/ZdDJ_XOZsVUAAAAC/lamar-jackson-nod-lamar-jackson.gif"
+    },
+    {
+      "name": "Grin and Bear the Swift Justice",
+      "record": "8-6",
+      "tier": "Playoffs",
+      "draftgrade": "C+",
+      "description": "I feel unmotivated to throw any slander. Good luck in the playoffs.",
+      "image": "https://media1.tenor.com/m/8b6rq_uHgNQAAAAd/malik-nabers.gif"
+    },
+    {
+      "name": "AIr Superiority",
+      "record": "10-4",
+      "tier": "Playoffs",
+      "draftgrade": "F",
+      "description": "JSN's back is heavy carrying your team. Chubba worked out well. who knew. ",
+      "image": "https://media1.tenor.com/m/bDeid5bnzmIAAAAC/good-better-best-ben-johnson.gif"
+    },
+    {
+      "name": "Commishin aint Easy",
+      "record": "8-6",
+      "tier": "Playoffs",
+      "draftgrade": "C",
+      "description": "Team was decimated. Just happy to be here. I'm sure I woulda coulda decimated every team if I didnt lose mugs. ",
+      "image": "https://media.tenor.com/vmvmvfiKKY8AAAAM/afro-bears.gif"
+    },
+    {
+      "name": "Same Season Diff Team",
+      "record": "7-7",
+      "tier": "Playoffs",
+      "draftgrade": "B+",
+      "description": "Well in the playoffs, I'm your first matchup. My team is decimated.",
+      "image": "https://media1.tenor.com/m/n_4Kr-3YubYAAAAd/dak-prescott.gif"
+    },
+    {
+      "name": "Sutton On My Face",
+      "record": "7-7",
+      "tier": "Playoffs",
+      "draftgrade": "C+",
+      "description": "Good luck. No shade at the moment.",
+      "image": "https://media1.tenor.com/m/wiK-3KvZnqAAAAAC/lilkirko-kirk.gif"
+    },
+    {
+      "name": "We Get Big Ol TDs",
+      "record": "5-9",
+      "tier": "Toilet Bowl",
+      "draftgrade": "F",
+      "description": "Welp. Better luck next year.",
+      "image": "https://media1.tenor.com/m/2rDOrhR0SAwAAAAC/tennessee-titans-cam-ward.gif"
+    },
+    {
+      "name": "Im Sorry Miss Jackson",
+      "record": "6-8",
+      "tier": "Toilet Bowl",
+      "draftgrade": "D",
+      "description": "Not sure what happend. Injuries? ",
+      "image": "https://media1.tenor.com/m/QFLeZbYDA1kAAAAC/drake-maye-drake-maybe.gif"
+    },
+    {
+      "name": "Caleb and The Revolution",
+      "record": "5-9",
+      "tier": "Toilet Bowl",
+      "draftgrade": "A",
+      "description": "Still, Just enjoy the bears season. 🐻⬇️",
+      "image": "https://media1.tenor.com/m/XP9flH0BX5EAAAAd/dance-football.gif"
+    },
+    {
+      "name": "4XCallowayIAM",
+      "record": "7-7",
+      "tier": "Playoffs",
+      "draftgrade": "C-",
+      "description": "Barely slipped in the by skin of your teeth.",
+      "image": "https://media.tenor.com/QKdhlcUQqAUAAAAM/dexter-dexter-lawrence.gif"
+    },
+    {
+      "name": "Stafford Infection",
+      "record": "2-12",
+      "tier": "Toilet Bowl",
+      "draftgrade": "C+",
+      "description": "You ended up with the worst regular season. Gotta wear the hat. ",
+      "image": "https://media1.tenor.com/m/3arPnMfTrNMAAAAC/lions-detroit-lions.gif"
+    }
+  ]
+}

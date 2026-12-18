@@ -1,7 +1,7 @@
 // Loads archive/<year>/q<quarter>report<year>.json and groups managers by tier.
 // Link to a specific report with quarterly-report.html?year=2026&q=1
 const DEFAULT_YEAR = 2026;
-const DEFAULT_QUARTER = 2;
+const DEFAULT_QUARTER = 4;
 
 document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
